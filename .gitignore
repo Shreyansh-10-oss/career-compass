@@ -1,10 +1,34 @@
+# Node
 node_modules/
+
+# Python virtual environments
 .venv/
+venv/
 env/
+backend/venv/
+
+# Environment files
+.env
+backend/.env
+.env.local
+.env.development
+.env.production
+
+# Build folders
 dist/
 build/
 .next/
+
+# Python cache
 __pycache__/
 *.pyc
-.env
+
+# Vercel
 .vercel
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
